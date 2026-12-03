@@ -1,0 +1,9 @@
+huggingface-hub>=2.4,<3
+numpy>=1.23
+opencv-python>=4.8
+fastapi>=0.115,<1
+psycopg[binary]>=3.2,<4
+python-multipart>=0.0.20
+sqlalchemy>=2.0,<3
+uvicorn[standard]>=0.34,<1
+ultralytics>=8.3,<9
